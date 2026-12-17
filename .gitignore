@@ -1,0 +1,52 @@
+# Installed dependencies and frontend output
+node_modules/
+/dist/
+/.npm-cache/
+
+# Local GeoTIFFs and raster sidecars
+/geotiff/
+/map_tiff/
+*.[Tt][Ii][Ff]
+*.[Tt][Ii][Ff][Ff]
+*.aux
+*.aux.xml
+*.ovr
+*.pyrx
+
+# Downloaded models, generated runs, and preview caches
+/models/
+/.model-cache/
+/processed/
+/tmp/
+*.safetensors
+embeddings.npy
+
+# Python environments and tool caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local settings, credentials, and editor state
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local archives and reference documents
+/archives/
+/ProblemStatement*.pdf

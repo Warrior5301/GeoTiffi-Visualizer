@@ -1,0 +1,30 @@
+/* Compact, icon-only actions. The text stays available to screen readers and appears on hover/focus. */
+button[data-tooltip],a[data-tooltip]{position:relative}
+button[data-tooltip]::after,a[data-tooltip]::after{content:attr(data-tooltip);position:absolute;z-index:200;top:calc(100% + 8px);left:50%;width:max-content;max-width:220px;transform:translate(-50%,-3px);padding:6px 9px;border:1px solid #e0e7dd;border-radius:5px;background:#fff;color:#50634f;box-shadow:0 4px 14px #10291820;font:500 10px 'Inter',sans-serif;letter-spacing:0;white-space:nowrap;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .12s ease,transform .12s ease,visibility .12s ease}
+button[data-tooltip]:hover::after,a[data-tooltip]:hover::after,button[data-tooltip]:focus-visible::after,a[data-tooltip]:focus-visible::after{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.explorer-nav.icon-mode-group{gap:0;padding:3px;border:1px solid #e2e8e1;border-radius:8px;background:#f6f8f5}
+.explorer-nav .nav-mode{width:39px;height:33px;padding:0;justify-content:center;border:1px solid transparent;border-radius:5px;background:transparent;color:#84927f;transition:background .15s,color .15s,box-shadow .15s}
+.explorer-nav .nav-mode:hover{color:#48704d;background:#eef3eb}
+.explorer-nav .nav-mode[aria-pressed=true]{background:#fff;color:#386949;border-color:#e4eae1;box-shadow:0 1px 4px #294b2a10}
+.explorer-nav .nav-mode:focus-visible{z-index:1}
+.tile-app .csv-top,.tile-app .refresh-indexes,.tile-app .pin-button,.demo-button.icon-tooltip,.primary.icon-tooltip,.export.icon-tooltip,.mode-back{width:36px;min-width:36px;height:36px;min-height:36px;padding:0;justify-content:center;gap:0}
+.tile-app .refresh-indexes{align-self:flex-end;width:34px;min-width:34px;height:31px;min-height:31px;margin:0 10px 4px;background:transparent;border:1px solid #e8eee5;border-radius:5px;color:#8c9d84}
+.tile-app .refresh-indexes:hover{background:#edf4eb}
+.tile-app .tile-workbench-heading .atlas-controls .icon-tooltip{overflow:visible}
+.tile-app .mode-tabs button.icon-tooltip{position:relative;overflow:visible}
+.tile-app .small-tabs button.icon-tooltip{overflow:visible}
+.tile-app .primary.icon-tooltip{width:100%;min-height:40px}
+.icon-tooltip[aria-pressed=true]{color:#47764d!important}
+.atlas-north{display:flex;align-items:center;justify-content:center;width:34px;height:34px}
+@media(max-width:740px){.explorer-nav.icon-mode-group{padding:2px;border-radius:7px}.explorer-nav .nav-mode{width:36px;height:31px}.tile-app .csv-top{margin-top:22px}}
+
+.viewer-page[hidden]{display:none!important}
+.header-actions{display:flex;align-items:center;gap:20px;min-width:0}
+.active-source{display:flex;align-items:center;gap:8px;color:#7d8d84;font-size:11px;min-width:0}
+.active-source>svg{flex:none;color:#64816f}
+.active-source>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:320px}
+.active-source strong{font-weight:600;color:#416650}
+.app-shell>.header{position:relative;z-index:10}
+.app-shell>.viewer-page>.error-message{margin:24px 40px}
+@media(max-width:760px){.header-actions{gap:10px}.active-source>span{max-width:160px;font-size:9px}.active-source>svg{display:none}.app-shell>.header .brand-sub,.app-shell>.header .brand-divider{display:none}}
+@media(max-width:460px){.active-source>span{max-width:115px}}

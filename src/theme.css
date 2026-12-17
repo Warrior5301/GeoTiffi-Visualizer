@@ -1,0 +1,59 @@
+.app-shell{min-height:100vh}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;flex:none;width:38px;height:38px;padding:0;border:1px solid #dfe6e1;border-radius:8px;background:#fff;color:#4d6858}
+.theme-toggle:hover{background:#eef4ef}
+:root[data-theme="dark"]{color-scheme:dark;background:#000000;color:#dedede}
+[data-theme="dark"]{--surface:#000000;--surface-raised:#000000;--surface-soft:#000000;--line:#2b2b2b;--text:#dedede;--muted:#ababab;--accent:#d2d2d2}
+[data-theme="dark"].app-shell{background:#000000;color:var(--text)}
+[data-theme="dark"] :is(.app,.tile-app,main){color:var(--text);background:transparent}
+[data-theme="dark"] :is(.header,.workspace,.sidebar,.viewer-panel,.viewer-heading,.explorer-layout,.pipeline-sidebar,.tile-workbench,.tile-workbench-heading,.panel-heading,.inspector,.atlas-summary,.tile-details){background:var(--surface);border-color:var(--line);color:var(--text)}
+[data-theme="dark"] :is(.viewer-toolbar,.viewer-status,.atlas-toolbar,.atlas-status,.privacy-note,.pipeline-outputs,.jump-to){background:var(--surface-soft);border-color:var(--line);color:var(--muted)}
+[data-theme="dark"] :is(.source-section,.selection-section,.tile-details>div,.atlas-summary>div,.inspector-body,.jump-to,.small-tabs,.pipeline-form,footer){border-color:var(--line)}
+[data-theme="dark"] :is(h1,h2,h3,.brand,.full-tile-id,.file-card strong,.tile-details strong,.atlas-summary strong,.model-card strong,.pipeline-outputs strong,.inspector-empty h3){color:var(--text)}
+[data-theme="dark"] :is(h1>span,.brand-icon,.live-dot){color:var(--accent)}
+[data-theme="dark"] :is(.brand-sub,.page-heading p,.eyebrow,.field,.coordinate-title,.coordinate-note,.advanced,.advanced small,.file-card small,.dropzone small,.privacy-note,.source-hint,.section-caption,.model-card small,.pipeline-outputs p,.below-workspace,footer,.inspector-body dt,.inspector-empty,.inspector-empty p,.bounds-details,.tile-details>div>span,.atlas-summary>div>span,.tile-details small,.atlas-summary small,.viewer-toolbar,.viewer-status,.atlas-toolbar,.atlas-status,.embedding-checkbox){color:var(--muted)}
+[data-theme="dark"] :is(.field input,.field select,.pipeline-form input,.pipeline-form select,.folder-select select,.url-form input){background:var(--surface-soft);color:var(--text);border-color:var(--line)}
+[data-theme="dark"] :is(.field>div,.field input,.folder-select select){border-color:var(--line)}
+[data-theme="dark"] input::placeholder{color:#858585}
+[data-theme="dark"] :is(input[type="checkbox"],progress){accent-color:#d4d4d4}
+[data-theme="dark"] :is(.field>div>span,.inspector-body dd,.inspector-embedding strong,.inspector-embedding small,.bounds-details summary){color:var(--accent)}
+[data-theme="dark"] :is(.dropzone,.file-card,.model-card,.inspector-embedding,.pipeline-progress,.overlap-preview,.mode-tabs){background:var(--surface-raised);border-color:var(--line);color:var(--muted)}
+[data-theme="dark"] :is(.upload-icon,.secondary,.export,.step,.badge,.version,.mode-tabs .active,.theme-toggle){background:var(--surface-raised);color:var(--accent);border-color:var(--line);box-shadow:none}
+[data-theme="dark"] .primary{background:#202020;color:#fff}
+[data-theme="dark"] .dropzone strong{color:var(--text)}
+[data-theme="dark"] .explorer-nav.icon-mode-group{background:var(--surface-soft);border-color:var(--line)}
+[data-theme="dark"] .explorer-nav .nav-mode{color:var(--muted)}
+[data-theme="dark"] .explorer-nav .nav-mode[aria-pressed="true"]{background:#202020;color:#dedede!important;border-color:#444444;box-shadow:none}
+[data-theme="dark"] :is(.theme-toggle,.explorer-nav .nav-mode):hover{background:#171717}
+[data-theme="dark"] .theme-toggle[aria-pressed="true"]{color:#e5e5e5!important}
+[data-theme="dark"] .active-source{color:var(--muted)}
+[data-theme="dark"] :is(.active-source strong,.active-source>svg,.grid-toggle.active,.small-tabs .active,.refresh-indexes){color:var(--accent)}
+[data-theme="dark"] :is(.brand-divider,.toolbar-divider){background:var(--line)}
+[data-theme="dark"] .tile-tooltip{background:#000000f5;color:var(--text);border-color:#3b3b3b;box-shadow:0 8px 28px #0006}
+[data-theme="dark"] .tile-tooltip :is(p,small,.tooltip-hint){color:var(--muted);border-color:var(--line)}
+[data-theme="dark"] .map-controls{background:#000000f5;border-color:#484848;color:#dedede}
+[data-theme="dark"] .map-controls>span{background:var(--line)}
+[data-theme="dark"] :is(.error-message,.pipeline-progress.failed){background:#000000;color:#f0bd9f;border-color:#654338}
+[data-theme="dark"] .source-warning{background:#000000;color:#e2c38e;border-color:#594a2e}
+:root[data-theme="dark"] :is(button,a)[data-tooltip]::after{background:#000000;color:#dedede;border-color:#3b3b3b;box-shadow:0 4px 16px #0005}
+[data-theme="dark"] :is(.viewer-toolbar,.atlas-toolbar) select{background:transparent;color:var(--muted)}
+[data-theme="dark"] :is(.viewer-toolbar,.atlas-toolbar) option{background:var(--surface);color:var(--text)}
+@media(max-width:760px){.theme-toggle{width:34px;height:35px}.header-actions{gap:8px}.active-source>span{max-width:130px}}
+@media(max-width:460px){.active-source>span{max-width:95px}}
+
+/* True-black surfaces; the original raster imagery keeps its own colours. */
+[data-theme="dark"] :is(.stage,.atlas-area,.tile-plane,.virtual-tile,.inspector-image,.overview){background-color:#000}
+[data-theme="dark"] .tile-plane{background-image:none}
+[data-theme="dark"] .brand-icon{background:#000;color:#dedede;border:1px solid #444}
+[data-theme="dark"] :is(.live-dot,.local-dot){background:#d4d4d4;box-shadow:none}
+[data-theme="dark"] .preview-label{background:#000e;color:#dedede;border-color:#444}
+[data-theme="dark"] .tile-address{background:#000b;border-color:#ffffff30}
+[data-theme="dark"] .tile-coordinate{background:linear-gradient(transparent,#000d)}
+[data-theme="dark"] .atlas-north{background:#000c;border-color:#444;color:#eee}
+[data-theme="dark"] .stage-vignette{box-shadow:none}
+[data-theme="dark"] .loading-overlay{background:#000d}
+[data-theme="dark"] .virtual-tile.hovered{box-shadow:0 0 0 2px #ccc,0 4px 15px #0008}
+[data-theme="dark"] .virtual-tile.selected{box-shadow:0 0 0 2px #fff}
+[data-theme="dark"] .selected-check{background:#eee;color:#111}
+[data-theme="dark"] .tile-scroll{scrollbar-color:#555 #000}
+[data-theme="dark"] .tile-scroll::-webkit-scrollbar-track,[data-theme="dark"] .tile-scroll::-webkit-scrollbar-corner{background:#000}
+[data-theme="dark"] .tile-scroll::-webkit-scrollbar-thumb{background:#555;border-color:#000}

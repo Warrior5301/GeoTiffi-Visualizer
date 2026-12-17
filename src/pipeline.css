@@ -1,0 +1,51 @@
+/* Compact shared navigation: 15% shorter than the original 78px bar. */
+.app-shell>.header{height:66.3px;padding:0 37px}
+.app-shell>.header .brand{font-size:25px;gap:9px;letter-spacing:-1.2px}
+.app-shell>.header .brand-icon{width:30px;height:30px;border-radius:8px}
+.app-shell>.header .brand-divider{height:20px;margin-left:10px}
+.app-shell>.header .brand-sub{font-size:11px}
+.app-shell>.header .nav-mode{width:34px;height:28px}
+.app-shell>.header .nav-mode>svg{width:15px;height:15px}
+.app-shell>.header .theme-toggle{width:33px;height:33px}
+.app-shell>.header .theme-toggle>svg{width:15px;height:15px}
+.app-shell>.header .header-actions{gap:12px}
+.tile-app .studio-heading{min-height:38px;margin-bottom:21px;align-items:center}
+.tile-app .studio-heading h1{margin:0;font-size:29px;letter-spacing:-1px}
+.tile-app .tile-downloads{display:flex;align-items:center;gap:8px}
+.tile-app .studio-heading .csv-top{margin:0;width:34px;min-height:34px;height:34px}
+.tile-app .pipeline-form{padding-top:21px}
+.tile-app .section-caption{font-size:10px;letter-spacing:.25px;gap:8px;margin:25px 0 12px;color:#6c8071}
+.section-caption>svg{flex:none;stroke-width:1.7}
+.tile-app .field .icon-field-label{display:flex;align-items:center;gap:6px;font-size:10px}
+.tile-app .studio-select{display:flex;align-items:center;gap:9px;position:relative;padding:0 11px;min-height:43px;border:1px solid #dfe7e1;border-radius:8px;background:#f9fbf9;color:#728779;transition:border-color .15s,box-shadow .15s}
+.tile-app .studio-select:focus-within{border-color:#7b9f85;box-shadow:0 0 0 3px #7b9f8518}
+.tile-app .studio-select>svg{flex:none;pointer-events:none}
+.tile-app .studio-select>svg:last-child{position:absolute;right:11px;width:13px}
+.tile-app .studio-select select{appearance:none;border:0;border-radius:0;background:transparent;flex:1;width:100%;min-width:0;padding:11px 19px 11px 0;font-size:11px;outline:none;cursor:pointer;color:#385741;box-shadow:none}
+.tile-app .studio-select select:focus-visible{outline:none}
+.tile-app .source-hint{margin:9px 2px 0;gap:6px;font-size:10px;font-variant-numeric:tabular-nums}
+.tile-app .pixel-input{border-radius:7px;min-height:40px;background:#fff}
+.tile-app .pixel-input input{padding:11px 0 11px 11px;font-size:12px;min-width:0}
+.tile-app .pixel-input>span{font-size:10px;padding:0 10px;color:#8b9b90}
+.tile-app .overlap-preview{min-height:39px;margin:14px 0 3px}
+.tile-app .overlap-preview>span{width:28px;height:28px;border-radius:4px}
+.tile-app .overlap-preview>span+span{margin-left:var(--overlap-offset,-7px);transition:margin-left .18s}
+.tile-app .overlap-preview strong{font-size:11px;font-variant-numeric:tabular-nums}
+.model-detail{display:flex;align-items:center;justify-content:space-between;padding:9px 3px 0;font-size:10px;color:#8b9e8d;font-variant-numeric:tabular-nums}
+.model-detail>span:last-child{display:flex;align-items:center}
+.tile-app .pipeline-form .build-button{margin-top:20px;min-height:42px;border-radius:8px;font-size:12px;font-weight:600;gap:8px;letter-spacing:.15px}
+.tile-app .build-button>svg{margin:0!important}
+.tile-app .compact-outputs{padding:15px 18px;gap:18px;align-items:center}
+.compact-outputs>span{display:flex;align-items:center;gap:6px;font-size:9px;letter-spacing:.3px}
+.tile-app .tile-tooltip>div>svg:last-child{margin-left:auto;color:#93a18d}
+.tile-app .tooltip-hint{display:flex;justify-content:flex-end}
+.tile-app .atlas-status>span:first-child{gap:9px}
+.tile-app .inspector-empty h3{font-size:11px;font-weight:500}
+.tile-app footer>span:last-child{display:flex}
+[data-theme="dark"] .tile-app :is(.studio-select,.pixel-input){background:#000;color:var(--muted);border-color:var(--line)}
+[data-theme="dark"] .tile-app .studio-select select{background:transparent;color:var(--text)}
+[data-theme="dark"] .tile-app .studio-select:focus-within{border-color:#888;box-shadow:0 0 0 3px #ffffff10}
+[data-theme="dark"] .tile-app :is(.section-caption,.model-detail,.overlap-preview strong){color:var(--muted)}
+[data-theme="dark"] .tile-app .overlap-preview>span{background:#151515;border-color:#666}
+[data-theme="dark"] .tile-app .overlap-preview>span+span{background:#ffffff12;border-color:#aaa}
+@media(max-width:760px){.app-shell>.header{height:56px;padding:0 15px}.app-shell>.header .brand{font-size:22px}.app-shell>.header .brand-icon{width:27px;height:27px}.app-shell>.header .brand-sub,.app-shell>.header .brand-divider{display:none}.tile-app .studio-heading{margin-bottom:16px}.tile-app .studio-heading h1{font-size:25px}.tile-app .pipeline-form .section-caption{margin:10px 0 5px}.tile-app .pipeline-form .build-button{margin-top:5px}.model-detail{grid-column:1/-1}.tile-app .overlap-preview{margin:3px 0}}

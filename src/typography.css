@@ -1,0 +1,85 @@
+/* Larger, high-contrast type and icons across both viewers. */
+:root{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:15px;color:#303030}
+.app-shell{--ui-text:#303030;--ui-secondary:#555555;--ui-icon:#111;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.5}
+.app-shell[data-theme="dark"]{--ui-text:#dedede;--ui-secondary:#b5b5b5;--ui-icon:#dedede}
+.app-shell :is(button,input,select,textarea){font-family:inherit}
+.app-shell[data-theme] :is(.app,.tile-app,.header) svg.lucide{color:var(--ui-icon)}
+.app-shell svg.lucide{width:20px;height:20px;flex-shrink:0;stroke-width:2;color:var(--ui-icon)}
+.app-shell .brand-icon{width:34px;height:34px;background:#111;color:#fff}
+.app-shell[data-theme] .brand-icon svg.lucide{width:23px;height:23px;color:#fff}
+.app-shell .header .brand{font-family:'Inter',sans-serif;font-size:28px;letter-spacing:-1.2px}
+.app-shell .header .brand-sub{font-size:13px;letter-spacing:0;color:var(--ui-secondary)}
+.app-shell .header .nav-mode{width:40px;height:34px}
+.app-shell .header .theme-toggle{width:38px;height:38px}
+.app-shell .header :is(.nav-mode,.theme-toggle)>svg.lucide{width:20px;height:20px}
+.app-shell .explorer-layout{grid-template-columns:300px minmax(350px,1fr) 280px}
+.app-shell .tile-app .studio-heading h1{font-family:'Inter',sans-serif;font-size:36px;font-weight:700;letter-spacing:-1.2px;color:var(--ui-text)}
+.app-shell .page-heading p{font-size:15px;color:var(--ui-secondary)}
+.app-shell :is(.panel-heading,.tile-workbench-heading){min-height:62px}
+.app-shell :is(.panel-heading,.tile-workbench-heading,.viewer-heading) h2{font-family:'Inter',sans-serif;font-size:15px;font-weight:650;color:var(--ui-text)}
+.app-shell .tile-app .pipeline-form{padding:22px}
+.app-shell .tile-app .section-caption{font-size:13px;font-weight:650;letter-spacing:.05px;gap:9px;color:var(--ui-text)}
+.app-shell .tile-app .field .icon-field-label{font-size:13px;font-weight:550;gap:7px;color:var(--ui-text)}
+.app-shell .tile-app .studio-select{min-height:48px;padding-left:12px;gap:10px}
+.app-shell .tile-app .studio-select select{font-size:14px;font-weight:500;padding-top:12px;padding-bottom:12px;padding-right:25px;color:var(--ui-text)}
+.app-shell .tile-app .studio-select>svg:last-child{width:18px;height:18px;right:10px}
+.app-shell .tile-app .pixel-input{min-height:46px}
+.app-shell .tile-app .pipeline-form .field input{font-size:15px;font-weight:500}
+.app-shell .tile-app .pixel-input>span{font-size:12px;font-weight:500;color:var(--ui-secondary)}
+.app-shell .tile-app :is(.source-hint,.model-detail){font-size:12px;color:var(--ui-secondary)}
+.app-shell .tile-app .overlap-preview strong{font-size:13px;font-weight:550;color:var(--ui-text)}
+.app-shell .tile-app .pipeline-form .build-button{min-height:46px;font-size:15px;background:#111;color:#fff;border-color:#111}
+.app-shell[data-theme] .primary svg.lucide{color:#fff}
+.app-shell[data-theme="dark"] .tile-app .build-button{background:#202020;border-color:#444}
+.app-shell .compact-outputs>span{font-size:12px;color:var(--ui-secondary)}
+.app-shell :is(.field,.coordinate-title,.advanced,.mode-tabs button){font-size:13px;color:var(--ui-secondary)}
+.app-shell .field input{font-size:14px;min-height:42px}
+.app-shell .field>div>span{font-size:12px}
+.app-shell .folder-select select{font-size:14px;min-height:46px}
+.app-shell :is(.dropzone strong,.file-card strong){font-size:13px}
+.app-shell :is(.dropzone small,.file-card small,.coordinate-note,.privacy-note,.advanced small){font-size:12px;color:var(--ui-secondary)}
+.app-shell :is(.viewer-toolbar,.viewer-status,.atlas-toolbar,.atlas-status){font-size:12px;color:var(--ui-secondary)}
+.app-shell :is(.viewer-toolbar,.atlas-toolbar) select{font-size:12px;color:var(--ui-text)}
+.app-shell .tile-app .atlas-status{font-size:12px}
+.app-shell .atlas-controls>span{font-size:12px;min-width:37px;color:var(--ui-text)}
+.app-shell .atlas-controls button{padding:7px}
+.app-shell .badge{font-size:10px;color:var(--ui-secondary)}
+.app-shell .step{font-size:12px}
+.app-shell :is(.atlas-summary,.tile-details)>div>span{font-size:11px;color:var(--ui-secondary);letter-spacing:.35px}
+.app-shell :is(.atlas-summary,.tile-details) strong{font-family:'Inter',sans-serif;font-size:15px;font-weight:600;color:var(--ui-text)}
+.app-shell :is(.atlas-summary,.tile-details) small{font-family:'Inter',sans-serif;font-size:12px;color:var(--ui-secondary)}
+.app-shell .inspector-body dl{font-size:13px;gap:14px 8px}
+.app-shell .inspector-body :is(dt,dd){font-size:13px;color:var(--ui-secondary)}
+.app-shell .inspector-body dd{color:var(--ui-text)}
+.app-shell .full-tile-id{font-size:12px;color:var(--ui-text)}
+.app-shell :is(.inspector-embedding strong,.bounds-details,.jump-to .field){font-size:12px;color:var(--ui-text)}
+.app-shell .inspector-embedding small{font-size:11px;color:var(--ui-secondary)}
+.app-shell .inspector-empty h3{font-size:14px;font-weight:500;color:var(--ui-secondary)}
+.app-shell :is(.inspector-empty,.empty-atlas)>svg.lucide{width:34px;height:34px}
+.app-shell[data-theme] .empty-atlas>span>svg.lucide{width:36px;height:36px;color:#fff}
+.app-shell .tile-address{font-size:10px}
+.app-shell .tile-coordinate{font-size:9px}
+.app-shell .tile-tooltip{width:280px}
+.app-shell .tile-tooltip strong{font-size:14px}
+.app-shell .tile-tooltip p{font-size:13px}
+.app-shell .tile-tooltip small{font-size:12px}
+.app-shell .tile-tooltip .tooltip-hint svg.lucide{width:17px;height:17px}
+.app-shell :is(.selected-check,.read-error-mark)>svg.lucide{width:12px;height:12px}
+.app-shell .atlas-north{width:40px;height:40px;background:#fffffff0;border-color:#ccc}
+.app-shell[data-theme="dark"] .atlas-north{background:#000e;border-color:#444}
+.app-shell .map-controls button{padding:10px}
+.app-shell .map-controls svg.lucide{width:22px;height:22px}
+.app-shell .preview-label{font-size:12px}
+.app-shell .stage-bottom>span:first-child{font-size:10px}
+.app-shell .stage-bottom>span:last-child{font-size:12px}
+.app-shell .pipeline-progress>div{font-size:12px;color:var(--ui-text)}
+.app-shell .pipeline-progress strong{font-size:11px}
+.app-shell .pipeline-progress small{font-size:11px;color:var(--ui-secondary)}
+.app-shell :is(.below-workspace,footer,.source-warning){font-size:12px;color:var(--ui-secondary)}
+.app-shell :is(button,a)[data-tooltip]::after{font-family:'Inter',sans-serif;font-size:12px}
+@media(min-width:1700px){.app-shell .explorer-layout{grid-template-columns:320px minmax(350px,1fr) 300px}}
+@media(max-width:1250px){.app-shell .explorer-layout{grid-template-columns:280px minmax(260px,1fr) 250px}.app-shell .tile-app .pipeline-form{padding:18px}}
+@media(max-width:1000px){.app-shell .explorer-layout{grid-template-columns:280px minmax(0,1fr)}}
+@media(max-width:760px){.app-shell .header .brand{font-size:25px}.app-shell .header .brand-icon{width:30px;height:30px}.app-shell .tile-app .studio-heading h1{font-size:30px}.app-shell .tile-app .pipeline-form{padding:18px}.app-shell :is(.panel-heading,.tile-workbench-heading) h2{font-size:14px}.app-shell .tile-app .section-caption{font-size:12px}}
+
+.app-shell[data-theme] :is(.selected-check,.read-error-mark)>svg.lucide{color:#111}

@@ -1,0 +1,8 @@
+# Python 3.10+; install a suitable PyTorch wheel for your CPU/CUDA platform.
+numpy>=1.26,<3
+Pillow>=10,<13
+rasterio>=1.4,<2
+torch>=2.2,<3
+transformers>=4.45,<6
+huggingface-hub>=0.25,<2
+safetensors>=0.4,<1
